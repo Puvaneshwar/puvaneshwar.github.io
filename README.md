@@ -1,6 +1,6 @@
 # Puvaneshwar M
 
-**AI/ML and Web Development | B.Tech Information Technology**
+**AI/ML and Web Development — B.Tech Information Technology**
 
 I build applications that bring machine learning and web development together. My projects explore computer vision, recommendation systems and practical user-facing workflows.
 
@@ -26,12 +26,12 @@ Monitored a live web portal for potential vulnerabilities and threats, gaining e
 
 ## Skills
 
-Python, Java, C | React, Node.js, Express.js, Flask | MongoDB, Oracle SQL, Firebase | Git | OpenCV, EfficientNetB0, Grad-CAM
+Python, Java, C; React, Node.js, Express.js, Flask; MongoDB, Oracle SQL, Firebase; Git; OpenCV, EfficientNetB0, Grad-CAM
 
 ## Education
 
-B.Tech in Information Technology, Thiagarajar College of Engineering | 2023-2027
+B.Tech in Information Technology, Thiagarajar College of Engineering — 2023–2027
 
 ## Contact
 
-[GitHub](https://github.com/Puvaneshwar) | [Email](mailto:puvaneshwar@student.tce.edu)
+[GitHub](https://github.com/Puvaneshwar) — [Email](mailto:puvaneshwar@student.tce.edu)
