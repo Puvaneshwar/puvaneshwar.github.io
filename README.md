@@ -1,15 +1,37 @@
-<h1 align="center">Hi, I'm Puvaneshwar</h1>
-<h3 align="center">A passionate frontend developer</h3>
+# Puvaneshwar M
 
-- I’m currently learning **React.js and GitHub**
+**AI/ML and Web Development | B.Tech Information Technology**
 
-- All of my projects are available at [https://puvaneshwar.github.io/](https://puvaneshwar.github.io/)
+I build applications that bring machine learning and web development together. My projects explore computer vision, recommendation systems and practical user-facing workflows.
 
-- How to reach me **puvaneshwar@student.tce.edu**
+## Selected projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+### Cataract Detection System
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+A cataract detection prototype using EfficientNetB0 and transfer learning to classify eye images. I built a Flask workflow for image uploads and automated inference, used OpenCV for preprocessing, and added Grad-CAM visualizations to explain predictions.
+
+[View CATARACT repository](https://github.com/Puvaneshwar/CATARACT)
+
+### EMOTIFYS - Emotion-Based Music Recommendation
+
+A mood-aware music application that uses real-time facial emotion detection to recommend music. The project brings computer vision and machine learning into a responsive application workflow, with Spotify integration.
+
+## Experience
+
+**AI and Machine Learning Intern | NextSkill Technologies | 2025-2026**  
+Worked on data preprocessing, model development and evaluation, applying machine learning concepts to an emotion-based music recommendation application.
+
+**Intern | Calculus Cloud Solutions | 2025**  
+Monitored a live web portal for potential vulnerabilities and threats, gaining exposure to vulnerability assessment, threat monitoring and security fundamentals.
+
+## Skills
+
+Python, Java, C | React, Node.js, Express.js, Flask | MongoDB, Oracle SQL, Firebase | Git | OpenCV, EfficientNetB0, Grad-CAM
+
+## Education
+
+B.Tech in Information Technology, Thiagarajar College of Engineering | 2023-2027
+
+## Contact
+
+[GitHub](https://github.com/Puvaneshwar) | [Email](mailto:puvaneshwar@student.tce.edu)
